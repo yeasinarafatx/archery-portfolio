@@ -75,10 +75,23 @@ function BenefitCard({
   return (
     <Reveal>
       <div className="rounded-xl border border-line bg-surface p-4 sm:p-5 shadow-sm">
-        <h3 className={`mb-3 text-base font-semibold flex items-center gap-2 ${accent ? "text-accent" : "text-foreground"}`}>
-          <span className={`h-2 w-2 rounded-full ${accent ? "bg-accent" : "bg-muted"}`} />
-          <span>{title}</span>
-        </h3>
+        <div className="mb-3 flex items-center justify-between gap-2">
+          <h3 className={`text-base font-semibold flex items-center gap-2 ${accent ? "text-accent" : "text-foreground"}`}>
+            <span className={`h-2 w-2 rounded-full ${accent ? "bg-accent" : "bg-muted"}`} />
+            <span>{title}</span>
+          </h3>
+          {title.toLowerCase().includes("fivics") && (
+            <div className="flex h-6 items-center rounded-lg border border-[#0066ff]/40 bg-white px-2 py-0.5 shadow-sm">
+              <Image
+                src="/logos/fivics-logo.png"
+                alt="FIVICS"
+                width={48}
+                height={16}
+                className="h-3.5 w-auto object-contain"
+              />
+            </div>
+          )}
+        </div>
         <ul className="space-y-2">
           {items.map((it) => (
             <li key={it} className="flex items-start gap-2.5 text-xs sm:text-sm text-foreground/85">

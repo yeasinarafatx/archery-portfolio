@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { SiteContent } from "@/lib/content";
 import { Reveal } from "./Reveal";
 import { SectionHeading } from "./SectionHeading";
@@ -9,6 +10,49 @@ export function PartnershipPitch({ c }: { c: SiteContent }) {
   return (
     <section id="partnership" className="border-t border-line bg-gradient-to-b from-background via-surface/60 to-background py-14 sm:py-18">
       <div className="mx-auto max-w-6xl px-4 sm:px-6">
+        {/* Official FIVICS Brand Ambassador Banner */}
+        <Reveal>
+          <div className="mb-10 sm:mb-12 overflow-hidden rounded-2xl border border-[#0066ff]/40 bg-gradient-to-r from-[#001833]/70 via-surface to-surface p-5 sm:p-7 shadow-2xl shadow-[#0066ff]/10">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-5">
+              <div className="flex items-center gap-4 sm:gap-6">
+                <div className="flex h-16 w-16 sm:h-20 sm:w-20 shrink-0 items-center justify-center rounded-2xl border border-[#0066ff]/40 bg-white p-2 sm:p-2.5 shadow-lg shadow-black/50">
+                  <Image
+                    src="/logos/fivics-logo.png"
+                    alt="FIVICS Archery - Lead to Victory"
+                    width={80}
+                    height={80}
+                    className="h-full w-full object-contain"
+                  />
+                </div>
+                <div className="space-y-1">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="inline-flex items-center gap-1.5 rounded-full border border-[#0066ff]/40 bg-[#0066ff]/15 px-2.5 py-0.5 font-mono text-[10.5px] font-semibold uppercase tracking-wider text-[#38bdf8]">
+                      Official Brand Proposal
+                    </span>
+                    <span className="font-mono text-[10.5px] text-muted uppercase tracking-wider">
+                      Lead to Victory
+                    </span>
+                  </div>
+                  <h3 className="text-xl sm:text-2xl font-bold tracking-tight text-foreground">
+                    FIVICS Archery Ambassadorship
+                  </h3>
+                  <p className="text-xs sm:text-sm text-muted">
+                    Dedicated Athlete & Sports Science Partnership · Recurve Archery Division
+                  </p>
+                </div>
+              </div>
+
+              <div className="flex sm:flex-col items-center sm:items-end justify-between sm:justify-center border-t sm:border-t-0 border-line/60 pt-3 sm:pt-0 gap-1.5">
+                <span className="font-mono text-[10.5px] uppercase tracking-wider text-muted">Equipment Proven</span>
+                <span className="inline-flex items-center gap-1.5 rounded-full border border-accent/40 bg-accent/15 px-3 py-1 font-mono text-xs font-semibold text-accent">
+                  <span className="h-1.5 w-1.5 rounded-full bg-accent animate-pulse" />
+                  <span>Shooting FIVICS Since 2017</span>
+                </span>
+              </div>
+            </div>
+          </div>
+        </Reveal>
+
         <SectionHeading eyebrow="Sponsorship Proposal" title={p.heading}>
           {p.subheading}
         </SectionHeading>

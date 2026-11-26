@@ -1,3 +1,4 @@
+import Image from "next/image";
 import type { SiteContent } from "@/lib/content";
 import { PhotoSlot, TargetRings } from "./PhotoSlot";
 import { Reveal } from "./Reveal";
@@ -175,11 +176,15 @@ function factIcon(label: string) {
   }
   if (norm.includes("fivics")) {
     return (
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="text-accent" aria-hidden>
-        <circle cx="12" cy="12" r="10" />
-        <circle cx="12" cy="12" r="6" />
-        <circle cx="12" cy="12" r="2" />
-      </svg>
+      <div className="flex h-5 w-5 items-center justify-center overflow-hidden rounded bg-white p-0.5 shadow-xs">
+        <Image
+          src="/logos/fivics-logo.png"
+          alt="FIVICS"
+          width={18}
+          height={18}
+          className="h-full w-full object-contain"
+        />
+      </div>
     );
   }
   if (norm.includes("coach")) {
