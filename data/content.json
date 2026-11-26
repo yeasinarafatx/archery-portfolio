@@ -1,0 +1,573 @@
+{
+  "name": "Yeasin Arafat",
+  "tagline": "Archer · Sports Science Researcher · Level 1 Archery Coach",
+  "email": "arafat9609@gmail.com",
+  "socials": [
+    {
+      "label": "Facebook",
+      "url": "https://www.facebook.com/share/1FD9zp8WdN/?mibextid=wwXIfr"
+    },
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/yeasin_arafat_x3"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/yeasin-arafat-884349369"
+    },
+    {
+      "label": "Archer Target",
+      "url": "https://archerstarget.netlify.app/"
+    }
+  ],
+  "heroPhoto": {
+    "id": "hero",
+    "src": "/uploads/1795623821865-448bc4f4.jpg",
+    "alt": "Yeasin Arafat with his recurve bow"
+  },
+  "about": {
+    "heading": "Who I am",
+    "paragraphs": [
+      "I'm Yeasin Arafat, a third-year Sports Science student at Jashore University of Science and Technology, a researcher in biomechanics, and a former competitive archer from Bangladesh.",
+      "I've shot with FIVICS equipment since 2017 - finger tabs, arrows, finger tapes, quivers, arrow rests and more. Over my career I won 10 National Medals in individual and team events and earned my Level 1 Archery Coach certification.",
+      "I stepped away from the sport to focus on my studies. Now I want to come back, and I want to do it with the brand that has been in my quiver the whole way."
+    ],
+    "request": "My request to FIVICS: help me return to archery with a complete recurve setup, and let me give back through honest content, research and digital work.",
+    "facts": [
+      {
+        "label": "National Medals",
+        "value": "10"
+      },
+      {
+        "label": "With FIVICS since",
+        "value": "2017"
+      },
+      {
+        "label": "Coaching",
+        "value": "Level 1"
+      },
+      {
+        "label": "Studying",
+        "value": "Sports Science"
+      }
+    ]
+  },
+  "aboutPhotos": [
+    {
+      "id": "p1",
+      "src": "/uploads/1795624440937-b6f10ca5.jpg",
+      "alt": "Photo slot 1"
+    },
+    {
+      "id": "p2",
+      "src": "/uploads/1795624450775-b3c245f2.jpg",
+      "alt": "Photo slot 2"
+    },
+    {
+      "id": "p3",
+      "src": "/uploads/1795624460413-5bca865b.jpg",
+      "alt": "Photo slot 3"
+    },
+    {
+      "id": "p4",
+      "src": "/uploads/1795701993081-cf36772a.jpg",
+      "alt": "Photo slot 4"
+    }
+  ],
+  "galleryPhotos": [
+    {
+      "id": "g1",
+      "src": "/uploads/1795623914769-f0aefe81.jpg",
+      "alt": "",
+      "caption": "National Archery Leauge Championship "
+    },
+    {
+      "id": "g2",
+      "src": "/uploads/1795623951306-2b122bc2.jpg",
+      "alt": "Draw & Anchor Technique",
+      "caption": "During Practice "
+    },
+    {
+      "id": "g3",
+      "src": "/uploads/1795624071131-d90337e8.jpg",
+      "alt": "FIVICS Equipment Setup",
+      "caption": "National Team "
+    },
+    {
+      "id": "g4",
+      "src": "/uploads/1795624100429-8c8ec7eb.jpg",
+      "alt": "Level 1 Coaching Session",
+      "caption": "Level 1 Coaching & Mentorship"
+    },
+    {
+      "id": "g5",
+      "src": "/uploads/1795624178330-41262728.jpg",
+      "alt": "Podium & Medal Ceremony",
+      "caption": "National Archery Championship Podium"
+    },
+    {
+      "id": "g6",
+      "src": "/uploads/1795624196089-d4c19957.jpg",
+      "alt": "Target & Scorecard",
+      "caption": "Consistent Target Grouping"
+    },
+    {
+      "id": "g7",
+      "src": "/uploads/1795624219879-9f86fcdc.jpg",
+      "alt": "Biomechanics Research in Action",
+      "caption": "Video Technique & Shot Analysis"
+    },
+    {
+      "id": "g8",
+      "src": "/uploads/1795624235693-7f38137a.jpg",
+      "alt": "Training Routine",
+      "caption": "Preparing for the Comeback"
+    },
+    {
+      "id": "f00b81b3",
+      "src": "/uploads/1795624247319-0219eec1.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "id": "7cc646ed",
+      "src": "/uploads/1795624263100-2e1c1ac9.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "id": "9e0f2498",
+      "src": "/uploads/1795624503024-bdfbd4e0.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "id": "f5bb0e04",
+      "src": "/uploads/1795624516590-23682685.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "id": "57203bd0",
+      "src": "/uploads/1795624533938-3952ccbf.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "id": "6f2e5439",
+      "src": "/uploads/1795664137414-d7d8fb7a.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "id": "0ceb0477",
+      "src": "/uploads/1795664151757-00a8d71b.jpg",
+      "alt": "",
+      "caption": ""
+    },
+    {
+      "id": "dfc02f00",
+      "src": "/uploads/1795664177833-0cb0068c.jpg",
+      "alt": "",
+      "caption": ""
+    }
+  ],
+  "achievements": [
+    {
+      "id": "a1",
+      "title": "10x National Archery Medalist",
+      "detail": "10 national championship medals (2 Gold, 4 Silver, 4 Bronze) across National Championships, Bangladesh Archery League, and Youth National events. Verified with official records."
+    },
+    {
+      "id": "a2",
+      "title": "Level 1 Archery Coach",
+      "detail": "Certified after completing multiple coaching courses."
+    },
+    {
+      "id": "a3",
+      "title": "World Archery athlete profile",
+      "detail": "Official World Archery profile and biography.",
+      "link": "https://www.worldarchery.sport/profile/52001/md-yeasin-arafat/biography"
+    },
+    {
+      "id": "a4",
+      "title": "Sports science researcher",
+      "detail": "Biomechanics and video-based shot-cycle analysis."
+    }
+  ],
+  "worldArcheryUrl": "https://www.worldarchery.sport/profile/52001/md-yeasin-arafat/biography",
+  "worldArcheryData": {
+    "athleteName": "MD Yeasin Arafat",
+    "athleteId": "52001",
+    "division": "Recurve Men",
+    "country": "Bangladesh (BAN)",
+    "profileUrl": "https://www.worldarchery.sport/profile/52001/md-yeasin-arafat/biography",
+    "biographySummary": "Officially registered archery athlete profile on World Archery.",
+    "status": "Verified Athlete"
+  },
+  "results": [
+    {
+      "id": "res-2025-bal",
+      "year": 2025,
+      "event": "Bangladesh Archery League 2025",
+      "result": "Bronze",
+      "medal": "bronze",
+      "link": "https://drive.google.com/file/d/1hTkLEXBrFVl3F55wXPIW76Hh-8vaENQv/view?usp=drivesdk"
+    },
+    {
+      "id": "res-2024-indep",
+      "year": 2024,
+      "event": "Independence Day Archery Tournament 2024",
+      "result": "7th place",
+      "medal": "placing",
+      "link": "https://www.ianseo.net/TourData/2024/17339/IFRM.php"
+    },
+    {
+      "id": "res-2024-youth-team",
+      "year": 2024,
+      "event": "6th National Youth Archery Championships 2024",
+      "result": "Team Silver",
+      "medal": "silver",
+      "link": "https://www.ianseo.net/TourData/2024/19902/TFRU21M.php"
+    },
+    {
+      "id": "res-2024-youth-ind",
+      "year": 2024,
+      "event": "6th National Youth Archery Championships 2024",
+      "result": "Individual Silver",
+      "medal": "silver",
+      "link": "https://www.ianseo.net/TourData/2024/19902/IFRU21M.php"
+    },
+    {
+      "id": "res-2024-ranking",
+      "year": 2024,
+      "event": "National Ranking Open Tournament 2024",
+      "result": "5th place",
+      "medal": "placing",
+      "link": "https://www.ianseo.net/TourData/2024/19948/IFRM.php"
+    },
+    {
+      "id": "res-2023-nat-team",
+      "year": 2023,
+      "event": "14th National Archery Championship 2023",
+      "result": "Team Silver",
+      "medal": "silver",
+      "link": "https://www.ianseo.net/TourData/2023/14508/TFRM.php"
+    },
+    {
+      "id": "res-2023-bal",
+      "year": 2023,
+      "event": "Bangladesh Archery League 2023",
+      "result": "Champion",
+      "medal": "gold",
+      "link": "https://drive.google.com/file/d/1gDg95BV7U5-ownMhyExwXDG5yFMSWJR7/view?usp=drivesdk"
+    },
+    {
+      "id": "res-2023-police",
+      "year": 2023,
+      "event": "Bangladesh Police Sports Award 2023",
+      "result": "Archery award",
+      "medal": "award",
+      "link": "https://drive.google.com/file/d/1ju13OuJafLfLZFJHthL4kZsVo82fOEAZ/view?usp=drivesdk"
+    },
+    {
+      "id": "res-2022-bal",
+      "year": 2022,
+      "event": "Bangladesh Archery League 2022",
+      "result": "Runners-up",
+      "medal": "silver",
+      "link": "https://drive.google.com/file/d/1amw3nQKtjDQF0s-ra0BA0Gz0WPkJp7mi/view?usp=drivesdk"
+    },
+    {
+      "id": "res-2022-youth-team",
+      "year": 2022,
+      "event": "4th Youth National Archery Championship 2022",
+      "result": "Team Gold (Under 21 Men)",
+      "medal": "gold",
+      "link": "https://www.ianseo.net/TourData/2022/12094/MEDLST.pdf?time=2022-10-18+09%3A42%3A16"
+    },
+    {
+      "id": "res-2022-youth-ind",
+      "year": 2022,
+      "event": "4th Youth National Archery Championship 2022",
+      "result": "Individual Bronze",
+      "medal": "bronze",
+      "link": "https://www.ianseo.net/TourData/2022/12094/IFRU21M.php"
+    },
+    {
+      "id": "res-2021-games",
+      "year": 2021,
+      "event": "9th Bangladesh Games Archery Championship 2021",
+      "result": "7th place",
+      "medal": "placing",
+      "link": "https://www.ianseo.net/TourData/2021/8235/IFRM.php"
+    },
+    {
+      "id": "res-2019-nat",
+      "year": 2019,
+      "event": "11th National Archery Championship 2019",
+      "result": "8th place",
+      "medal": "placing",
+      "link": "https://www.ianseo.net/TourData/2019/6635/IFRM.php"
+    },
+    {
+      "id": "res-2019-youth-cadet",
+      "year": 2019,
+      "event": "3rd Youth National Archery Championship 2019 (Cadet)",
+      "result": "Individual Bronze",
+      "medal": "bronze",
+      "link": "https://www.ianseo.net/TourData/2019/6506/IBRCM.php"
+    },
+    {
+      "id": "res-2019-youth-star",
+      "year": 2019,
+      "event": "3rd Youth National Archery Championship 2019 (Young Star)",
+      "result": "Individual Bronze",
+      "medal": "bronze",
+      "link": "https://www.ianseo.net/TourData/2019/6506/IBRYM.php"
+    }
+  ],
+  "resumeVideo": {
+    "id": "resume",
+    "title": "Hi, I'm Yeasin Arafat",
+    "url": " https://youtu.be/Ipsh98f34N8"
+  },
+  "shootingVideos": [
+    {
+      "id": "v1",
+      "title": "Shooting - front view",
+      "url": "https://youtube.com/shorts/naDycWFR0Vw?si=A0r5Wwo2sjY7swZL",
+      "tag": ""
+    },
+    {
+      "id": "v2",
+      "title": "",
+      "url": "https://youtu.be/xFkkA7QvLms?si=io0rvE6piD7sQxuR",
+      "tag": ""
+    },
+    {
+      "id": "v3",
+      "title": "",
+      "url": "https://youtu.be/sPuBrgJ5Lj0?si=JgMYqLeC-milor1m",
+      "tag": ""
+    },
+    {
+      "id": "v4",
+      "title": "",
+      "url": "https://youtu.be/nxg-WQRZjXk?si=qC9lpyktZJN0d6kR",
+      "tag": ""
+    },
+    {
+      "id": "e6d96f3b",
+      "title": "",
+      "url": "November 26, 2026 https://youtu.be/b4j6lpeFY1Y",
+      "tag": ""
+    }
+  ],
+  "contentVideos": [
+    {
+      "id": "cv1",
+      "title": "Archery Shot Cycle & Biomechanical Breakdown",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/14u9MS27PcL/",
+      "tag": "Reel & Analysis",
+      "description": "High-FPS breakdown of recurve expansion, anchor alignment, and clicker control.",
+      "facebookUrl": "https://www.facebook.com/share/r/14u9MS27PcL/"
+    },
+    {
+      "id": "cv2",
+      "title": "FIVICS Equipment Setup & Finger Tab Tuning",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/1FLWTh4idr/",
+      "tag": "Gear Setup",
+      "description": "Customizing finger tab platform height, spacer tension, and cordovan leather break-in for consistent release.",
+      "facebookUrl": "https://www.facebook.com/share/r/1FLWTh4idr/"
+    },
+    {
+      "id": "cv3",
+      "title": "National Archery League Mindset & Training Vlog",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/1MPiGNw143/",
+      "tag": "Training Vlog",
+      "description": "Documenting arrow volume tracking, matchplay pressure simulation, and competition prep.",
+      "facebookUrl": "https://www.facebook.com/share/r/1MPiGNw143/"
+    },
+    {
+      "id": "cv4",
+      "title": "Level 1 Coaching: Eliminating Release Plucking",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/186u137vVA/",
+      "tag": "Coaching Tip",
+      "description": "Instructional breakdown helping recurve archers maintain rhomboid engagement through the clicker.",
+      "facebookUrl": "https://www.facebook.com/share/r/186u137vVA/"
+    },
+    {
+      "id": "0eeb0b7d",
+      "title": "Archer Athletic Conditioning & Mobility Workout",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/1EGXFbVSQh/",
+      "facebookUrl": "https://www.facebook.com/share/r/1EGXFbVSQh/",
+      "thumbnail": "",
+      "tag": "Fitness & Form",
+      "description": "Core, shoulder stability, and rhomboid strength exercises tailored for recurve archery."
+    },
+    {
+      "id": "49fa7cce",
+      "title": "High-Speed 240fps Arrow Release Dynamics",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/v/1ECXFAZJcb/",
+      "facebookUrl": "https://www.facebook.com/share/v/1ECXFAZJcb/",
+      "thumbnail": "",
+      "tag": "Slow-Motion",
+      "description": "Ultra slow-motion capture showing string clearance, vane flight, and stabilizer vibration dampening."
+    },
+    {
+      "id": "fd7c1408",
+      "title": "",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/1QtnzAccuH/",
+      "facebookUrl": "https://www.facebook.com/share/r/1QtnzAccuH/",
+      "thumbnail": "",
+      "tag": "Fitness",
+      "description": ""
+    },
+    {
+      "id": "d71b50d5",
+      "title": "",
+      "platform": "facebook",
+      "url": "https://www.facebook.com/share/r/1DbRBfCZZ3/",
+      "facebookUrl": "https://www.facebook.com/share/r/1DbRBfCZZ3/",
+      "thumbnail": "",
+      "tag": "Reel",
+      "description": ""
+    }
+  ],
+  "publications": [
+    {
+      "id": "pub-1",
+      "title": "Effect of Ramadan intermittent fasting on archery performance: A natural experiment among elite national-level archers in Bangladesh",
+      "authors": "MD Yeasin Arafat ",
+      "venue": "Jashore University of Science and Technology (JUST)",
+      "year": "2026",
+      "abstract": "Thirty-eight national-level archers participated (Muslim fasting group: n=34; Hindu non-fasting control: n=4). Pre-Ramadan baseline scores were from the National Open Ranking Tournament-1. Trial scores were from the National Trials Tournament-1, covering 72 arrows per day over two days at 70m (Recurve) and 50m (Compound). Paired t-test, independent t-test, and Pearson correlations were conducted using Jamovi (Version 2.6.45).",
+      "pdfUrl": "/uploads/1795692466028-f8b919fe.pdf",
+      "externalUrl": "",
+      "tags": [
+        "National Archery Event"
+      ]
+    },
+    {
+      "id": "pub-2",
+      "title": "Upper arm strength as a predictor of throwing velocity in university- level male javelin throwers",
+      "authors": "MD Yeasin Arafat",
+      "venue": "International Journal of Scientific Reports",
+      "year": "2026",
+      "abstract": "Investigated the relationship between upper arm strength (5-kg seated medicine ball throw) and maximal javelin release velocity in university-level male throwers ($n = 8$). Found a very strong positive correlation ($r = 0.916, p = 0.001$), confirming that explosive upper-body strength directly drives higher throwing velocity.",
+      "pdfUrl": "/uploads/1795692780911-3bed61c9.pdf",
+      "externalUrl": "http://www.sci-rep.com",
+      "tags": [
+        "FIVICS Finger Tab",
+        "Equipment Science",
+        "Release Dynamics"
+      ]
+    }
+  ],
+  "archerTarget": {
+    "status": "Under development",
+    "summary": "Archer Target is an app I'm building for video-based archery technique and shot-cycle analysis, turning a phone recording into clear, coachable feedback.",
+    "forArchers": [
+      "Break every shot into its phases and see where form drifts",
+      "Compare sessions over time with measurable progress",
+      "Give coaches a shared, visual language for feedback"
+    ],
+    "forFivics": [
+      "Branded training content built around FIVICS equipment",
+      "A data-driven angle for reviews: how gear affects form",
+      "A long-term tool that keeps FIVICS inside the training routine"
+    ],
+    "partnership": "I'm not looking for a one-off deal. I want a lifelong partnership where Archer Target and FIVICS grow together.",
+    "demoVideo": {
+      "id": "at-demo",
+      "title": "Archer Target demo",
+      "url": "https://youtube.com/shorts/AdVLAqEOOtc?si=a_igVb6aopHWyjLc"
+    },
+    "liveUrl": "https://archerstarget.netlify.app/"
+  },
+  "partnershipPitch": {
+    "heading": "The FIVICS Partnership Proposition",
+    "subheading": "A Symbiotic, High-Return Partnership Built on Sports Science, Authentic Content & Athletic Comeback",
+    "story": "FIVICS has been my trusted brand since 2017. For 9 years, FIVICS finger tabs, arrows, rests, and quivers accompanied me through 10 national championship medals, coach qualifications, and national titles. When I stepped away to complete my third-year Sports Science degree at JUST, my devotion to archery didn't end — it deepened into academic biomechanics and digital development.",
+    "problem": "The only barrier between me and the competitive shooting line today is the capital cost of a complete international recurve kit (riser, limbs, stabilizers, and accessories) as a full-time university student.",
+    "solution": "By partnering with me, FIVICS is not offering a charity handout. You are investing in an educated brand ambassador who produces high-quality video content, publishes biomechanics analyses, coaches young archers, and champions your brand across Bangladesh and South Asia.",
+    "pillars": [
+      {
+        "title": "Rigorous Biomechanics & Product Testing",
+        "description": "As a 3rd-year Sports Science researcher, I don't just shoot — I scientifically analyze arrow clearance, string friction, finger tab pressure, and muscular activation. My reviews carry genuine academic and technical weight.",
+        "highlight": "Science-Backed Product Reviews"
+      },
+      {
+        "title": "Creator Reach across Facebook & Reels",
+        "description": "I actively produce tutorials, short-form reels, and competition vlogs, introducing international archery gear to emerging athletes and archery enthusiasts across South Asia and worldwide.",
+        "highlight": "Engaged Creator Community"
+      },
+      {
+        "title": "Archer Target App Synergy",
+        "description": "My shot-cycle analysis application (Archer Target) can feature FIVICS equipment benchmarks and digital training modules, establishing a direct software touchpoint for modern athletes.",
+        "highlight": "Digital Innovation Partner"
+      },
+      {
+        "title": "Grassroots Coaching Ambassadorship",
+        "description": "As a certified Level 1 Archery Coach, I train aspiring athletes. When a coach shoots with and trusts FIVICS, every student in the academy adopts that same benchmark of excellence.",
+        "highlight": "Next-Generation Influence"
+      }
+    ],
+    "commitments": [
+      "2x In-depth Facebook & digital video technical training & product review breakdowns per month.",
+      "Dedicated social media stories, reels, and gear breakdowns showcasing FIVICS durability.",
+      "Prominent FIVICS branding on competition jersey, quiver, chest guard, and official media appearances.",
+      "A long-term, loyal partnership committed to representing the brand from national leagues to international stages."
+    ]
+  },
+  "roadmap": [
+    {
+      "id": "r1",
+      "period": "Before",
+      "title": "Competitive years",
+      "detail": "10 National Medals, Level 1 coach certification.",
+      "level": 55,
+      "kind": "past"
+    },
+    {
+      "id": "r2",
+      "period": "Now",
+      "title": "Comeback begins",
+      "detail": "Returning to training while studying and researching.",
+      "level": 35,
+      "kind": "now"
+    },
+    {
+      "id": "r3",
+      "period": "Year 1",
+      "title": "Back on the line",
+      "detail": "Regular competition and a steady stream of FIVICS content.",
+      "level": 60,
+      "kind": "future"
+    },
+    {
+      "id": "r4",
+      "period": "Year 1.5",
+      "title": "National Team selection",
+      "detail": "Reclaim a spot on the Bangladesh National Team through ranked national trials",
+      "level": 78,
+      "kind": "future"
+    },
+    {
+      "id": "r5",
+      "period": "Year 2",
+      "title": "International circuit",
+      "detail": "Compete consistently in World Archery events, representing Bangladesh and FIVICS.",
+      "level": 95,
+      "kind": "future"
+    }
+  ]
+}
