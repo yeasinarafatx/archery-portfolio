@@ -49,14 +49,8 @@ export function Contact({ c }: { c: SiteContent }) {
         </Reveal>
       </div>
 
-      <div className="flex flex-col sm:flex-row items-center justify-between gap-3 border-t border-line px-5 py-5 text-xs text-muted max-w-6xl mx-auto text-center sm:text-left">
+      <div className="flex items-center justify-center border-t border-line px-5 py-5 text-xs text-muted max-w-6xl mx-auto text-center">
         <p>© 2026 {c.name}. All rights reserved.</p>
-        <a
-          href="/admin"
-          className="text-muted/60 transition hover:text-accent font-mono text-[11px]"
-        >
-          Admin Portal 🔒
-        </a>
       </div>
     </footer>
   );

@@ -6,10 +6,8 @@ export const ADMIN_COOKIE = "admin_session";
 const MAX_AGE_SECONDS = 60 * 60 * 24 * 7;
 
 function secret(): string {
-  return (
-    process.env.ADMIN_SECRET ||
-    "c278f596414cbc66cd98cda3a2f98899dc96e69e7d94f7f5"
-  );
+  // No hardcoded fallback: admin is disabled unless env vars are configured.
+  return process.env.ADMIN_SECRET || process.env.ADMIN_PASSWORD || "";
 }
 
 function sign(payload: string): string {
@@ -25,9 +23,8 @@ function safeEqual(a: string, b: string): boolean {
 export function checkPassword(input: string): boolean {
   if (!input) return false;
   const configured = process.env.ADMIN_PASSWORD;
-  // Allow either configured password from .env.local or simple master password 'arafat2026'
-  if (configured && safeEqual(input, configured)) return true;
-  return safeEqual(input, "arafat2026");
+  if (!configured) return false;
+  return safeEqual(input, configured);
 }
 
 export function createSessionToken(): string {
@@ -36,7 +33,7 @@ export function createSessionToken(): string {
 }
 
 function verifySessionToken(token: string | undefined): boolean {
-  if (!token) return false;
+  if (!token || !secret()) return false;
   const [expires, sig] = token.split(".");
   if (!expires || !sig) return false;
   if (!safeEqual(sig, sign(expires))) return false;
